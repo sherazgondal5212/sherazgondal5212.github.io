@@ -51,6 +51,22 @@ a{text-decoration:none;color:inherit}
 .card h4{font-size:13.5px;margin:8px 0 5px;line-height:1.3}
 .card p{font-size:12px;color:#64748b;margin-bottom:10px}
 .card a{font-size:12px;color:#b7790f;font-weight:700}
+.projects{background:#f8fafc;padding:50px 0;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0}
+.projects h2{text-align:center;font-size:28px;font-weight:800}
+.projects .sub{text-align:center;color:#64748b;font-size:13px;margin:6px 0 8px}
+.gh-link{display:block;text-align:center;font-size:13px;color:#0a3673;font-weight:700;margin-bottom:24px}
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.proj{border:1px solid #e2e8f0;background:#fff;border-radius:14px;padding:18px;display:flex;flex-direction:column;cursor:pointer}
+.proj:hover{border-color:#04122e;box-shadow:0 10px 24px rgba(0,0,0,.08);transform:translateY(-2px)}
+.proj .top-row{display:flex;justify-content:space-between;align-items:center}
+.proj .top-row span{font-size:11px;font-weight:700;color:#b7790f;background:#fef3c7;padding:4px 8px;border-radius:20px}
+.proj h3{font-size:16px;margin:10px 0 6px;word-break:break-all}
+.proj p{font-size:12.5px;color:#64748b;flex:1}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.tags span{font-size:11px;background:#f1f5f9;border:1px solid #e2e8f0;padding:3px 7px;border-radius:20px}
+.proj-btns{display:flex;gap:8px}
+.btn-dark{background:#04122e;color:#fff!important;padding:9px 12px;border-radius:8px;font-size:12px;font-weight:700;flex:1;text-align:center}
+.btn-light{border:1px solid #cbd5e1;padding:9px 12px;border-radius:8px;font-size:12px;font-weight:700;flex:1;text-align:center}
 .port{background:#04122e;color:#fff;padding:48px 0}
 .port h2{text-align:center;font-size:27px}
 .port .sub{text-align:center;color:#94a3b8;font-size:13px;margin:6px 0 24px}
@@ -65,91 +81,117 @@ footer{background:#020813;color:#94a3b8;padding:34px 0 14px;font-size:13px}
 footer h4{color:#fff;font-size:13px;margin-bottom:10px}
 footer li{list-style:none;margin-bottom:6px}
 .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px}
-@media(max-width:900px){.hero .c{grid-template-columns:1fr}.menu{display:none}.grid{grid-template-columns:repeat(2,1fr)}.p-grid{grid-template-columns:repeat(2,1fr)}.f-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.hero .c{grid-template-columns:1fr}.menu{display:none}.grid{grid-template-columns:repeat(2,1fr)}.p-grid{grid-template-columns:repeat(2,1fr)}.proj-grid{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.grid,.p-grid{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
-<div class="top"><div class="c"><div>✉️ hello@gondaldigitalagency.com &nbsp;|&nbsp; 🌍 Global Services</div><div>in &nbsp; X &nbsp; ▶️ &nbsp; <b>Get a Free Consultation →</b></div></div></div>
+<div class="top"><div class="c"><div>✉️ info@gondaldigitalagency.com &nbsp;|&nbsp; 🌍 Global Services</div><div>in &nbsp; X &nbsp; ▶️ &nbsp; <b>Get a Free Consultation →</b></div></div></div>
+<div class="nav"><div class="c"><a href="#" class="logo"><b>GDA</b><div><span>GONDAL</span><small>DIGITAL AGENCY</small></div></a><div class="menu"><a href="#">Home</a><a href="#">About Us</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#">Case Studies</a><a href="#">Contact</a><a href="#" class="btn-g">Get a Quote</a></div></div></div>
 
-<div class="nav"><div class="c">
-<a href="#" class="logo"><b>GDA</b><div><span>GONDAL</span><small>DIGITAL AGENCY</small></div></a>
-<div class="menu"><a href="#">Home</a><a href="#">About Us</a><a href="#">Services</a><a href="#">Projects</a><a href="#">Case Studies</a><a href="#">Insights</a><a href="#">Contact</a><a href="#" class="btn-g">Get a Quote</a></div>
+<section class="hero"><div class="c"><div><h1>Engineering the Cloud.<br><span>Enabling Growth.</span></h1><p>International Cloud & Digital Engineering Agency - Specializing in AWS, DevOps and Scalable Solutions.<br><b style="color:#fff">Founder: Muhammad Sheraz Gondal</b></p><div class="hero-btns"><a href="#services" class="btn-g">Explore Our Services →</a><a href="#projects" class="btn-o">💻 View My Projects</a></div></div><div class="aws-box"><h3>☁️ AWS Cloud Solutions</h3><p>Leverage AWS's powerful infrastructure for scalable, secure cloud solutions</p><div class="aws-grid"><div><b>☁️ Infrastructure</b><small>Scalable Cloud Infrastructure</small></div><div><b>♾️ DevOps</b><small>CI/CD Pipelines & Automation</small></div><div><b>🛡️ Security</b><small>Security & Compliance</small></div><div><b>📈 Monitoring</b><small>Cloud Monitoring</small></div></div></div></div></section>
+
+<section class="sec" id="services"><div class="c"><h2>Our Complete Portfolio - All Services</h2><p class="sub">Everything from gondaldigitalagency.com - Cloud, Web, Marketing & E-Commerce in one place</p>
+<div class="cat"><div class="cat-head"><h3><i>☁️</i> Cloud & DevOps Engineering</h3><a href="#projects">View Projects →</a></div><div class="grid">
+<div class="card"><div class="ic">☁️</div><h4>AWS Cloud Architecture</h4><p>Multi-AZ VPC, ALB, Auto Scaling, RDS, CloudFront OAC</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">♾️</div><h4>DevOps & CI/CD</h4><p>GitHub Actions, Jenkins, Ansible, Zero-Downtime</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">☸️</div><h4>Docker & Kubernetes</h4><p>ECR, EKS, Helm, Ingress, HPA Autoscaling</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">&lt;/&gt;</div><h4>Infrastructure as Code</h4><p>Terraform Modules, S3 State Locking, Drift Detection</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">🛡️</div><h4>Cloud Security & DevSecOps</h4><p>Trivy, SonarQube, OPA/Kyverno, IAM, SSM</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">💲</div><h4>Cloud Cost Optimization</h4><p>Save 30-40% AWS Cost, FinOps, Rightsizing</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">📈</div><h4>Monitoring & Reliability</h4><p>CloudWatch, Prometheus, Grafana, 99.9% Uptime</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">🔄</div><h4>Cloud Migration</h4><p>On-Prem to AWS, Lift & Shift, Re-Platform</p><a href="#projects">View Project →</a></div>
 </div></div>
+<div class="cat"><div class="cat-head"><h3><i>💻</i> Web & App Development</h3><a href="#projects">View Projects →</a></div><div class="grid">
+<div class="card"><div class="ic">🌐</div><h4>Custom Web Development</h4><p>Business Websites, Landing Pages, Web Apps</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">🛒</div><h4>Shopify & WooCommerce</h4><p>High-Converting Online Stores</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">📱</div><h4>Mobile App Development</h4><p>Android & iOS Apps, Flutter</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">🎨</div><h4>UI/UX Design</h4><p>Modern, User-Friendly Interfaces</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">📝</div><h4>WordPress Development</h4><p>Fast, Secure, SEO-Ready WordPress</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">🤖</div><h4>AI Receptionist & AI Solutions</h4><p>AI Agents, Chatbots, Automation</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">✍️</div><h4>Content & Copywriting</h4><p>Blogs, Ad Copy, Social Captions</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">🎨</div><h4>Branding & Graphic Design</h4><p>Logo, Brand Refresh, Business Cards</p><a href="#projects">View Project →</a></div>
+</div></div>
+<div class="cat"><div class="cat-head"><h3><i>📣</i> Digital Marketing & SEO</h3><a href="#projects">View Projects →</a></div><div class="grid">
+<div class="card"><div class="ic">🔍</div><h4>SEO & AI SEO Optimization</h4><p>Technical SEO, AI Search, Keyword Ranking</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">🎯</div><h4>Meta / Google / TikTok / YouTube Ads</h4><p>High-ROI Paid Ad Campaigns</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">📱</div><h4>Social Media Management</h4><p>Content Plans, Posting, Engagement</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">📍</div><h4>Google Business Profile (GMB)</h4><p>Local SEO, Reviews, Map Ranking</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">✉️</div><h4>Email Marketing</h4><p>Campaigns, Funnels, Lead Magnets</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">📊</div><h4>Analytics & Reporting</h4><p>Data-Driven Growth Insights</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">⭐</div><h4>Reputation Management</h4><p>Reviews, Ratings, Trust Building</p><a href="#projects">View Project →</a></div>
+<div class="card"><div class="ic">📦</div><h4>Amazon FBA / Etsy / TikTok Shop</h4><p>E-Commerce Management & Growth</p><a href="#projects">View Project →</a></div>
+</div></div>
+</div></section>
 
-<section class="hero"><div class="c">
-<div>
-<h1>Engineering the Cloud.<br><span>Enabling Growth.</span></h1>
-<p>International Cloud & Digital Engineering Agency - Specializing in AWS, DevOps and Scalable Solutions.<br><b style="color:#fff">Founder: Muhammad Sheraz Gondal</b></p>
-<div class="hero-btns"><a href="#services" class="btn-g">Explore Our Services →</a><a href="#" class="btn-o">▶ Watch Our Story</a></div>
+<!-- PROJECTS - ALL 18 EXACT REPOS - CLICK ANYWHERE = REPO OPEN -->
+<section class="projects" id="projects"><div class="c">
+<h2>💻 My Projects - Live on GitHub</h2>
+<p class="sub">Kisi bhi project par click karo - seedha uski GitHub Repository khul jayegi</p>
+<a class="gh-link" href="https://github.com/sherazgondal5212?tab=repositories" target="_blank" rel="noopener">⭐ github.com/sherazgondal5212 - View All Repositories ↗</a>
+<div class="proj-grid">
+
+<!-- 1 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/terraform-aws-ha-web-tier','_blank')"><div class="top-row"><span>TERRAFORM • AWS • HCL</span></div><h3>terraform-aws-ha-web-tier</h3><p>Production-style AWS web tier in modular Terraform: VPC, ALB and Auto Scaling Group across 2 AZs, chained security groups, SSM instead of SSH, IMDSv2, S3 remote state with native locking.</p><div class="tags"><span>Terraform</span><span>AWS</span><span>VPC</span><span>ALB</span><span>Auto Scaling</span><span>SSM</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/terraform-aws-ha-web-tier" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/terraform-aws-ha-web-tier" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 2 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-terraform-s3-remote-state-locking','_blank')"><div class="top-row"><span>TERRAFORM • S3 • STATE LOCKING</span></div><h3>aws-terraform-s3-remote-state-locking</h3><p>Terraform remote state in a hardened S3 bucket with native state locking (use_lockfile), no DynamoDB. Includes a real concurrent-run lock test, evidence and architecture diagram.</p><div class="tags"><span>Terraform</span><span>S3</span><span>use_lockfile</span><span>No DynamoDB</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-terraform-s3-remote-state-locking" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-terraform-s3-remote-state-locking" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 3 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/terraform-ec2-security-group','_blank')"><div class="top-row"><span>TERRAFORM • EC2 • SECURITY</span></div><h3>terraform-ec2-security-group</h3><p>Terraform project on AWS: hardened Amazon Linux 2023 EC2 web server with a restricted security group (SSH from one IP only), IMDSv2, encrypted EBS and full test evidence. By Gondal Digital Agency.</p><div class="tags"><span>Terraform</span><span>EC2</span><span>Security Group</span><span>IMDSv2</span><span>Encrypted EBS</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/terraform-ec2-security-group" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/terraform-ec2-security-group" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 4 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-rds-private-subnet-backups','_blank')"><div class="top-row"><span>AWS • RDS • SHELL</span></div><h3>aws-rds-private-subnet-backups</h3><p>Amazon RDS MySQL in private subnets with encryption, automated backups, Secrets Manager password and security-group-only access. AWS CLI deployment, tested via SSM, with CLI/JSON evidence.</p><div class="tags"><span>RDS</span><span>MySQL</span><span>Private Subnet</span><span>Secrets Manager</span><span>SSM</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-rds-private-subnet-backups" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-rds-private-subnet-backups" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 5 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-s3-cloudfront-oac-hosting','_blank')"><div class="top-row"><span>AWS • S3 • CLOUDFRONT • HTML</span></div><h3>aws-s3-cloudfront-oac-hosting</h3><p>Private S3 static site served via CloudFront with Origin Access Control (OAC), plus a least-privilege IAM deploy role validated with IAM Access Analyzer. Built with AWS CLI on CloudShell. By Gondal Digital Agency.</p><div class="tags"><span>S3</span><span>CloudFront</span><span>OAC</span><span>IAM</span><span>Access Analyzer</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-s3-cloudfront-oac-hosting" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-s3-cloudfront-oac-hosting" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 6 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-alb-autoscaling-ec2','_blank')"><div class="top-row"><span>AWS • ALB • AUTOSCALING • EC2</span></div><h3>aws-alb-autoscaling-ec2</h3><p>Production-style AWS project demonstrating an Application Load Balancer (ALB), EC2 Auto Scaling, health checks, self-healing, and CloudWatch-based scaling using AWS CLI.</p><div class="tags"><span>AWS</span><span>ALB</span><span>Auto Scaling</span><span>EC2</span><span>CloudWatch</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-alb-autoscaling-ec2" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-alb-autoscaling-ec2" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 7 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-custom-vpc-nat','_blank')"><div class="top-row"><span>AWS • VPC • NAT • SHELL</span></div><h3>aws-custom-vpc-nat</h3><p>Custom AWS VPC with 2 public and 2 private subnets across 2 AZs, Internet Gateway and NAT Gateway. Private EC2 reaches the internet outbound only, with no public IP and no inbound rules.</p><div class="tags"><span>VPC</span><span>NAT Gateway</span><span>IGW</span><span>Private Subnet</span><span>Shell</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-custom-vpc-nat" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-custom-vpc-nat" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 8 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-ecr-ec2-docker-deployment','_blank')"><div class="top-row"><span>AWS • ECR • DOCKER • SHELL</span></div><h3>aws-ecr-ec2-docker-deployment</h3><p>Private Docker image in Amazon ECR deployed to EC2 using IAM role and SSM (no SSH). Immutable tags, image scan triage, v1-v3 releases. By Gondal Digital Agency.</p><div class="tags"><span>ECR</span><span>Docker</span><span>EC2</span><span>IAM</span><span>SSM</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-ecr-ec2-docker-deployment" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-ecr-ec2-docker-deployment" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 9 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/docker-compose-flask-postgres','_blank')"><div class="top-row"><span>DOCKER • FLASK • POSTGRES • PYTHON</span></div><h3>docker-compose-flask-postgres</h3><p>Multi-container Flask + PostgreSQL app with Docker Compose: internal networks, named volumes, healthchecks, non-root image and JSON 503 error handling. Built and tested in AWS CloudShell.</p><div class="tags"><span>Docker Compose</span><span>Flask</span><span>PostgreSQL</span><span>Python</span><span>Healthchecks</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/docker-compose-flask-postgres" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/docker-compose-flask-postgres" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 10 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/docker-healthcheck-flask','_blank')"><div class="top-row"><span>DOCKER • FLASK • HEALTHCHECK • HTML</span></div><h3>docker-healthcheck-flask</h3><p>Flask API in Docker with a HEALTHCHECK, Gunicorn and a non-root user. Tested in AWS CloudShell, including a failed-check test. Project 1.2 of the Gondal Digital Agency Cloud & DevOps portfolio.</p><div class="tags"><span>Docker</span><span>Flask</span><span>HEALTHCHECK</span><span>Gunicorn</span><span>Non-Root</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/docker-healthcheck-flask" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/docker-healthcheck-flask" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 11 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/devops-portfolio','_blank')"><div class="top-row"><span>DEVOPS PORTFOLIO • PYTHON</span></div><h3>devops-portfolio</h3><p>Hands-on Cloud & DevOps portfolio: Docker, AWS, Terraform, Kubernetes and DevSecOps projects</p><div class="tags"><span>Docker</span><span>AWS</span><span>Terraform</span><span>Kubernetes</span><span>DevSecOps</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/devops-portfolio" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/devops-portfolio" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 12 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/docker-nginx-automated-webapp','_blank')"><div class="top-row"><span>DOCKER • NGINX • HTML</span></div><h3>docker-nginx-automated-webapp</h3><p>A Dockerized web application deployed with Nginx Alpine, featuring a custom Gondal Digital Agency website, automated verification scripts, HTTP testing, and project documentation.</p><div class="tags"><span>Docker</span><span>Nginx</span><span>Alpine</span><span>HTML</span><span>Automation</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/docker-nginx-automated-webapp" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/docker-nginx-automated-webapp" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 13 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-vpc-networking-project','_blank')"><div class="top-row"><span>AWS • VPC • NETWORKING</span></div><h3>aws-vpc-networking-project</h3><p>Secure, Scalable & Cost-Optimized AWS VPC | 15/15 Tests PASS | 99.99% Uptime | 60% Cost Reduction | 6 Automation Scripts | 9/9 Resources Cleaned — $0 Bill Risk | Gondal Digital Agency</p><div class="tags"><span>VPC</span><span>Networking</span><span>Automation</span><span>Cost-Optimized</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-vpc-networking-project" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-vpc-networking-project" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 14 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/Os-administration-automation','_blank')"><div class="top-row"><span>LINUX • SHELL • AUTOMATION</span></div><h3>Os-administration-automation</h3><p>Linux Administration, Bash Scripting, System Monitoring, Backup and Automation</p><div class="tags"><span>Linux</span><span>Bash</span><span>Shell</span><span>Monitoring</span><span>Backup</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/Os-administration-automation" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/Os-administration-automation" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 15 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/aws-foundation-and-billing','_blank')"><div class="top-row"><span>AWS • FOUNDATION • BILLING</span></div><h3>aws-foundation-and-billing</h3><p>AWS Foundation & Billing - Secure, cost-controlled AWS setup with IAM, S3, EC2, $5 Budget Alerts | Project 1 of 16 for Gondal Digital Agency</p><div class="tags"><span>AWS</span><span>IAM</span><span>S3</span><span>EC2</span><span>Budget Alerts</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/aws-foundation-and-billing" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/aws-foundation-and-billing" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 16 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/automated-lamp-stack-aws-ansible','_blank')"><div class="top-row"><span>ANSIBLE • LAMP • AWS • IaC</span></div><h3>automated-lamp-stack-aws-ansible</h3><p>Automated LAMP Stack Deployment on AWS with Ansible | IaC | One-command deployment of Apache, MySQL, PHP on EC2. PLAY RECAP: failed=0 | DevOps Project by Muhammad Sheraz</p><div class="tags"><span>Ansible</span><span>LAMP</span><span>AWS</span><span>Apache</span><span>MySQL</span><span>PHP</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/automated-lamp-stack-aws-ansible" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212/automated-lamp-stack-aws-ansible" target="_blank" rel="noopener" onclick="event.stopPropagation()">⭐ Star Repo</a></div></div>
+
+<!-- 17 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/sherazgondal5212.github.io','_blank')"><div class="top-row"><span>PORTFOLIO • HTML • LIVE SITE</span></div><h3>sherazgondal5212.github.io</h3><p>Personal portfolio website of Muhammad Sheraz Gondal, Cloud & DevOps Engineer (AWS, Docker, Kubernetes, Terraform, CI/CD)</p><div class="tags"><span>HTML</span><span>Portfolio</span><span>AWS</span><span>DevOps</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/sherazgondal5212.github.io" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://sherazgondal5212.github.io" target="_blank" rel="noopener" onclick="event.stopPropagation()">🌐 Live Demo ↗</a></div></div>
+
+<!-- 18 -->
+<div class="proj" onclick="window.open('https://github.com/sherazgondal5212/sherazgondal5212','_blank')"><div class="top-row"><span>GITHUB PROFILE • README</span></div><h3>sherazgondal5212</h3><p>GitHub Profile README - Cloud & DevOps Engineer. Follow for AWS, Terraform, Docker, Kubernetes projects and updates.</p><div class="tags"><span>Profile</span><span>Cloud</span><span>DevOps</span></div><div class="proj-btns"><a class="btn-dark" href="https://github.com/sherazgondal5212/sherazgondal5212" target="_blank" rel="noopener" onclick="event.stopPropagation()">📂 View Repository ↗</a><a class="btn-light" href="https://github.com/sherazgondal5212" target="_blank" rel="noopener" onclick="event.stopPropagation()">👤 Follow Me ↗</a></div></div>
+
 </div>
-<div class="aws-box"><h3>☁️ AWS Cloud Solutions</h3><p>Leverage AWS's powerful infrastructure for scalable, secure cloud solutions</p><div class="aws-grid">
-<div><b>☁️ Infrastructure</b><small>Scalable Cloud Infrastructure</small></div>
-<div><b>♾️ DevOps</b><small>CI/CD Pipelines & Automation</small></div>
-<div><b>🛡️ Security</b><small>Security & Compliance</small></div>
-<div><b>📈 Monitoring</b><small>Cloud Monitoring</small></div>
-</div></div>
+<p style="text-align:center;margin-top:18px;font-size:13px;color:#64748b">Total 18 Projects - Sab ke links live hain.</p>
 </div></section>
 
-<section class="sec" id="services"><div class="c">
-<h2>Our Complete Portfolio - All Services</h2>
-<p class="sub">Everything from gondaldigitalagency.com - Cloud, Web, Marketing & E-Commerce in one place</p>
+<section class="port"><div class="c"><h2>Featured Case Studies</h2><p class="sub">Real Results, Real Impact</p><div class="p-grid"><div class="p-card"><span>FINTECH • AWS</span><h3>Fintech Cloud Migration</h3><p>Complete migration to AWS with zero downtime</p><b>60% Cost Reduction</b></div><div class="p-card"><span>MOBILE APP</span><h3>Mobile App Development</h3><p>Cross-platform app for healthcare provider</p><b>50K+ Downloads</b></div><div class="p-card"><span>E-COMMERCE</span><h3>E-Commerce Growth</h3><p>Shopify + Amazon FBA + Ads Growth</p><b>3x Revenue Growth</b></div><div class="p-card"><span>SAAS • KUBERNETES</span><h3>SaaS Platform Scaling</h3><p>EKS + Helm + HPA Autoscaling</p><b>99.9% Uptime</b></div></div></div></section>
 
-<div class="cat"><div class="cat-head"><h3><i>☁️</i> Cloud & DevOps Engineering</h3><a href="#">View All →</a></div>
-<div class="grid">
-<div class="card"><div class="ic">☁️</div><h4>AWS Cloud Architecture</h4><p>Multi-AZ VPC, ALB, Auto Scaling, RDS, CloudFront OAC</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">♾️</div><h4>DevOps & CI/CD</h4><p>GitHub Actions, Jenkins, Ansible, Zero-Downtime</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">☸️</div><h4>Docker & Kubernetes</h4><p>ECR, EKS, Helm, Ingress, HPA Autoscaling</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">&lt;/&gt;</div><h4>Infrastructure as Code</h4><p>Terraform Modules, S3 State Locking, Drift Detection</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">🛡️</div><h4>Cloud Security & DevSecOps</h4><p>Trivy, SonarQube, OPA/Kyverno, IAM, SSM</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">💲</div><h4>Cloud Cost Optimization</h4><p>Save 30-40% AWS Cost, FinOps, Rightsizing</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">📈</div><h4>Monitoring & Reliability</h4><p>CloudWatch, Prometheus, Grafana, 99.9% Uptime</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">🔄</div><h4>Cloud Migration</h4><p>On-Prem to AWS, Lift & Shift, Re-Platform</p><a href="#">Learn More →</a></div>
-</div></div>
-
-<div class="cat"><div class="cat-head"><h3><i>💻</i> Web & App Development</h3><a href="#">View All →</a></div>
-<div class="grid">
-<div class="card"><div class="ic">🌐</div><h4>Custom Web Development</h4><p>Business Websites, Landing Pages, Web Apps</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">🛒</div><h4>Shopify & WooCommerce</h4><p>High-Converting Online Stores</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">📱</div><h4>Mobile App Development</h4><p>Android & iOS Apps, Flutter</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">🎨</div><h4>UI/UX Design</h4><p>Modern, User-Friendly Interfaces</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">📝</div><h4>WordPress Development</h4><p>Fast, Secure, SEO-Ready WordPress</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">🤖</div><h4>AI Receptionist & AI Solutions</h4><p>AI Agents, Chatbots, Automation</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">✍️</div><h4>Content & Copywriting</h4><p>Blogs, Ad Copy, Social Captions</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">🎨</div><h4>Branding & Graphic Design</h4><p>Logo, Brand Refresh, Business Cards</p><a href="#">Learn More →</a></div>
-</div></div>
-
-<div class="cat"><div class="cat-head"><h3><i>📣</i> Digital Marketing & SEO</h3><a href="#">View All →</a></div>
-<div class="grid">
-<div class="card"><div class="ic">🔍</div><h4>SEO & AI SEO Optimization</h4><p>Technical SEO, AI Search, Keyword Ranking</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">🎯</div><h4>Meta / Google / TikTok / YouTube Ads</h4><p>High-ROI Paid Ad Campaigns</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">📱</div><h4>Social Media Management</h4><p>Content Plans, Posting, Engagement</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">📍</div><h4>Google Business Profile (GMB)</h4><p>Local SEO, Reviews, Map Ranking</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">✉️</div><h4>Email Marketing</h4><p>Campaigns, Funnels, Lead Magnets</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">📊</div><h4>Analytics & Reporting</h4><p>Data-Driven Growth Insights</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">⭐</div><h4>Reputation Management</h4><p>Reviews, Ratings, Trust Building</p><a href="#">Learn More →</a></div>
-<div class="card"><div class="ic">📦</div><h4>Amazon FBA / Etsy / TikTok Shop</h4><p>E-Commerce Management & Growth</p><a href="#">Learn More →</a></div>
-</div></div>
-
-</div></section>
-
-<section class="port"><div class="c">
-<h2>Featured Case Studies</h2><p class="sub">Real Results, Real Impact</p>
-<div class="p-grid">
-<div class="p-card"><span>FINTECH • AWS</span><h3>Fintech Cloud Migration</h3><p>Complete migration to AWS with zero downtime</p><b>60% Cost Reduction</b></div>
-<div class="p-card"><span>MOBILE APP</span><h3>Mobile App Development</h3><p>Cross-platform app for healthcare provider</p><b>50K+ Downloads</b></div>
-<div class="p-card"><span>E-COMMERCE</span><h3>E-Commerce Growth</h3><p>Shopify + Amazon FBA + Ads Growth</p><b>3x Revenue Growth</b></div>
-<div class="p-card"><span>SAAS • KUBERNETES</span><h3>SaaS Platform Scaling</h3><p>EKS + Helm + HPA Autoscaling</p><b>99.9% Uptime</b></div>
-</div>
-</div></section>
-
-<footer><div class="c"><div class="f-grid">
-<div><a href="#" class="logo" style="color:#fff"><b>GDA</b><div><span>GONDAL</span><small>DIGITAL AGENCY</small></div></a><p style="margin-top:10px">Engineering the Cloud. Enabling Growth.<br>Founder: Muhammad Sheraz Gondal<br>📍 Global Services (Pakistan)<br>📞 +92 308 8001980<br>✉️ info@gondaldigitalagency.com</p></div>
-<div><h4>Services</h4><ul><li>AWS & DevOps</li><li>Web Development</li><li>SEO & Marketing</li><li>E-Commerce</li></ul></div>
-<div><h4>Company</h4><ul><li>About Us</li><li>Projects</li><li>Case Studies</li><li>Contact</li></ul></div>
-<div><h4>Get a Free Consultation</h4><p>Turn your idea into a scalable solution.</p><a href="#" class="btn-g">Get a Quote →</a></div>
-</div><div class="copy"><span>© 2025 Gondal Digital Agency. All rights reserved.</span><span>Privacy Policy | Terms | Cookie Policy</span><span>🌍 gondaldigitalagency.com</span></div></div></footer>
-
+<footer><div class="c"><div class="f-grid"><div><a href="#" class="logo" style="color:#fff"><b>GDA</b><div><span>GONDAL</span><small>DIGITAL AGENCY</small></div></a><p style="margin-top:10px">Engineering the Cloud. Enabling Growth.<br>Founder: Muhammad Sheraz Gondal<br>📍 Global Services (Pakistan)<br>📞 +92 308 8001980<br>✉️ info@gondaldigitalagency.com<br>💻 github.com/sherazgondal5212</p></div><div><h4>Services</h4><ul><li>AWS & DevOps</li><li>Web Development</li><li>SEO & Marketing</li><li>E-Commerce</li></ul></div><div><h4>Company</h4><ul><li>About Us</li><li><a href="#projects">Projects</a></li><li>Case Studies</li><li>Contact</li></ul></div><div><h4>Get a Free Consultation</h4><p>Turn your idea into a scalable solution.</p><a href="#" class="btn-g">Get a Quote →</a></div></div><div class="copy"><span>© 2025 Gondal Digital Agency. All rights reserved.</span><span>Privacy Policy | Terms | Cookie Policy</span><span>🌍 gondaldigitalagency.com</span></div></div></footer>
 </body>
 </html>
