@@ -1,417 +1,177 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Gondal Digital Agency provides web development, digital marketing, SEO, e-commerce, IT solutions, AWS Cloud and DevOps engineering services worldwide.">
-<meta name="theme-color" content="#071a33">
-<title>Gondal Digital Agency | Digital & Cloud Solutions</title>
-
-<style>
-:root {
-  --navy:#071a33;
-  --navy2:#102b4c;
-  --gold:#d8bd83;
-  --white:#ffffff;
-  --muted:#aebdce;
-  --light:#f5f7fa;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--white);
-  color:#172337;
-  line-height:1.7;
-}
-a{text-decoration:none;color:inherit}
-.container{width:90%;max-width:1180px;margin:auto}
-header{
-  background:var(--navy);
-  position:sticky;top:0;z-index:1000;
-  border-bottom:1px solid #263b54;
-}
-.nav{
-  min-height:76px;display:flex;
-  justify-content:space-between;align-items:center;
-  gap:20px;
-}
-.logo{font-size:22px;font-weight:800;color:var(--gold)}
-.logo small{display:block;font-size:9px;letter-spacing:3px;color:white}
-.nav-links{display:flex;gap:22px;align-items:center}
-.nav-links a{font-size:13px;color:#fff}
-.nav-links a:hover{color:var(--gold)}
-.menu-btn{display:none;background:none;color:white;border:0;font-size:27px;cursor:pointer}
-.btn{
-  display:inline-block;padding:12px 22px;
-  border-radius:5px;font-weight:700;
-  background:var(--gold);color:var(--navy);
-  transition:.2s;
-}
-.btn:hover{transform:translateY(-3px)}
-.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
-.hero{
-  background:linear-gradient(120deg,#071a33,#102e50);
-  color:white;padding:110px 0 100px;
-}
-.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(36px,6vw,66px);line-height:1.13;margin:22px 0}
-.hero h1 span{color:var(--gold)}
-.hero p{max-width:700px;color:#c5d0dc;font-size:17px;margin-bottom:30px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-.hero-note{margin-top:35px;font-size:13px;color:#aebdce}
-section{padding:85px 0}
-.section-head{text-align:center;max-width:760px;margin:0 auto 45px}
-.section-head h2{font-size:clamp(28px,4vw,42px);color:var(--navy);margin:10px 0}
-.section-head p{color:#64748b}
-.section-tag{color:#a17d3e;font-size:12px;font-weight:bold;letter-spacing:2px}
-.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
-.about-grid h2{font-size:36px;color:var(--navy);line-height:1.2;margin:12px 0}
-.about-grid p{color:#64748b;margin:12px 0}
-.about-box{background:var(--navy);color:white;padding:35px;border-radius:10px}
-.about-box h3{color:var(--gold);font-size:24px}
-.about-box p{color:#c5d0dc}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
-.stat{border:1px solid #38516c;padding:14px;border-radius:6px}
-.stat strong{display:block;color:var(--gold);font-size:22px}
-.stat span{font-size:11px;color:#c5d0dc}
-.services{background:var(--light)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{
-  background:white;padding:28px;border:1px solid #e4e9ef;
-  border-radius:9px;transition:.2s;
-}
-.card:hover{transform:translateY(-5px);box-shadow:0 12px 30px #071a3312}
-.card-icon{font-size:29px;margin-bottom:12px}
-.card h3{color:var(--navy);font-size:19px;margin-bottom:10px}
-.card p{font-size:14px;color:#64748b;margin-bottom:14px}
-.card ul{padding-left:19px;color:#526176;font-size:13px}
-.card li{margin:5px 0}
-.card .learn{display:inline-block;color:#a17d3e;font-weight:bold;font-size:13px;margin-top:18px}
-.cloud-section{background:var(--navy);color:white}
-.cloud-section .section-head h2{color:white}
-.cloud-section .section-head p{color:#bdc9d7}
-.cloud-card{background:#102b4c;border:1px solid #29435e}
-.cloud-card h3{color:white}
-.cloud-card p,.cloud-card ul{color:#c0ccda}
-.cloud-card .learn{color:var(--gold)}
-.tech-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:35px}
-.tech-tags span{padding:8px 15px;border:1px solid #425771;border-radius:30px;color:#e1e8ef;font-size:12px}
-.projects{background:#f7f8fa}
-.project-card{background:white;border:1px solid #e2e8f0;border-radius:8px;padding:23px}
-.project-number{color:#a17d3e;font-weight:bold;font-size:12px;letter-spacing:2px}
-.project-card h3{color:var(--navy);font-size:17px;line-height:1.4;margin:10px 0}
-.project-card p{color:#64748b;font-size:13px}
-.project-category{font-size:11px;color:#a17d3e;font-weight:bold;margin-top:15px}
-.project-link{display:inline-block;margin-top:15px;color:#a17d3e;font-size:13px;font-weight:bold}
-.international{
-  background:linear-gradient(120deg,#071a33,#173758);
-  color:white;
-}
-.international h2{font-size:clamp(30px,4vw,45px);line-height:1.2;margin:15px 0}
-.international p{color:#c5d0dc;max-width:720px}
-.countries{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}
-.countries span{border:1px solid #50657e;padding:9px 17px;border-radius:30px;font-size:13px}
-.founder-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:40px;align-items:center}
-.founder-mark{
-  background:var(--navy);color:var(--gold);
-  display:grid;place-items:center;min-height:260px;
-  font-size:65px;font-weight:800;border-radius:10px;
-}
-.founder-grid h2{font-size:32px;color:var(--navy)}
-.founder-grid p{color:#64748b;margin:12px 0}
-.founder-role{color:#a17d3e;font-weight:bold}
-.contact{background:var(--light)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
-.contact-info{background:var(--navy);color:white;padding:35px;border-radius:9px}
-.contact-info h3{color:var(--gold);font-size:24px;margin-bottom:15px}
-.contact-info p{color:#c5d0dc;margin:12px 0}
-.contact-form{background:white;padding:30px;border-radius:9px}
-.contact-form input,.contact-form textarea,.contact-form select{
- width:100%;padding:13px;margin:8px 0 15px;
- border:1px solid #dce2e9;border-radius:5px;font:inherit;
-}
-.contact-form label{font-size:13px;font-weight:bold;color:var(--navy)}
-.contact-form textarea{min-height:120px;resize:vertical}
-.contact-form button{border:0;cursor:pointer;font-size:15px}
-footer{background:#041225;color:white;padding:40px 0;text-align:center}
-footer p{color:#9eafc2;font-size:13px;margin:8px}
-footer a{color:var(--gold)}
-@media(max-width:900px){
- .nav-links{display:none;position:absolute;top:76px;left:0;width:100%;background:var(--navy);padding:25px;flex-direction:column}
- .nav-links.active{display:flex}
- .menu-btn{display:block}
- .grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:650px){
- section{padding:60px 0}
- .hero{padding:75px 0}
- .grid,.about-grid,.founder-grid,.contact-grid{grid-template-columns:1fr}
- .stats{grid-template-columns:1fr}
- .founder-mark{min-height:180px}
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Sheraz Gondal | Cloud, DevSecOps & Infrastructure Architect</title>
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link href="https://googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #060a12;
+      color: #e2e8f0;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-card {
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.14);
+      transition: all 0.28s ease;
+    }
+    .glass-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(56, 189, 248, 0.5);
+      box-shadow: 0 14px 32px -10px rgba(14, 165, 233, 0.28);
+    }
+    .hero-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(14, 165, 233, 0.2) 0%, rgba(6, 10, 18, 0) 68%);
+    }
+  </style>
 </head>
+<body class="antialiased selection:bg-sky-500 selection:text-white">
 
-<body>
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#060a12]/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <span class="px-2.5 py-1 rounded bg-gradient-to-r from-amber-400 to-yellow-600 text-slate-950 font-extrabold text-sm tracking-wider">GDA</span>
+        <span class="font-bold text-white tracking-tight text-sm sm:text-base">Muhammad Sheraz Gondal</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#expertise" class="hover:text-sky-400 transition">5 Core Pillars</a>
+        <a href="#projects" class="hover:text-sky-400 transition">Projects (19)</a>
+        <a href="#agency" class="hover:text-sky-400 transition">Agency</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold transition">Hire / Consult</a>
+      </nav>
+    </div>
+  </header>
 
-<header>
- <div class="container nav">
-  <a class="logo" href="#home">GDA<small>GONDAL DIGITAL AGENCY</small></a>
-  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav class="nav-links" id="navLinks">
-   <a href="#home">Home</a>
-   <a href="#about">About</a>
-   <a href="#services">Services</a>
-   <a href="#cloud">Cloud & DevOps</a>
-   <a href="#projects">Projects</a>
-   <a href="#international">Global Clients</a>
-   <a href="#contact">Contact</a>
-  </nav>
- </div>
-</header>
+  <!-- Hero Section -->
+  <section class="hero-glow pt-20 pb-16 px-4 sm:px-6 lg:px-8 border-b border-slate-800/60">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        CLOUD ARCHITECTURE · KUBERNETES · TERRAFORM · DEVSECOPS
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
+        Production Cloud &amp;<br />
+        <span class="bg-gradient-to-r from-sky-400 via-cyan-300 to-amber-300 bg-clip-text text-transparent">
+          DevSecOps Engineering.
+        </span>
+      </h1>
+      <p class="mt-6 text-base sm:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+        Hi, I'm <strong class="text-white">Muhammad Sheraz Gondal</strong> — Cloud &amp; DevSecOps Engineer and Founder at <strong class="text-amber-400">Gondal Digital Agency</strong>. I design automated AWS architectures, Kubernetes (EKS) deployments, reusable Terraform modules, and zero-trust CI/CD security pipelines.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="#projects" class="px-6 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition shadow-lg shadow-sky-500/25">
+          Explore 19 Ranked Projects →
+        </a>
+        <a href="https://github.com" target="_blank" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm border border-slate-700 transition">
+          GitHub Profile
+        </a>
+        <a href="https://gondaldigitalagency.com" target="_blank" class="px-6 py-3 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 font-semibold text-sm border border-amber-500/30 transition">
+          Gondal Digital Agency ↗
+        </a>
+      </div>
 
-<main>
-<section class="hero" id="home">
- <div class="container">
-  <div class="eyebrow">WELCOME TO GONDAL DIGITAL AGENCY</div>
-  <h1>Digital Innovation.<br><span>Cloud Engineering.</span><br>Business Growth.</h1>
-  <p>Global digital solutions for modern businesses. We bring together software development, digital marketing, e-commerce and cloud engineering to help businesses build, grow and innovate.</p>
-  <div class="hero-actions">
-   <a class="btn" href="#services">Explore Our Services</a>
-   <a class="btn btn-outline" href="#contact">Start a Project</a>
-  </div>
-  <div class="hero-note">Serving businesses worldwide · Remote project collaboration</div>
- </div>
-</section>
+      <!-- Metrics Bar -->
+      <div class="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto">
+        <div class="glass-card rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">19</div>
+          <div class="text-xs text-slate-400 mt-1 font-mono">VERIFIED REPOSITORIES</div>
+        </div>
+        <div class="glass-card rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-extrabold text-sky-400">5 Pillars</div>
+          <div class="text-xs text-slate-400 mt-1 font-mono">CLOUD &amp; DEVSECOPS</div>
+        </div>
+        <div class="glass-card rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">Zero-Trust</div>
+          <div class="text-xs text-slate-400 mt-1 font-mono">TRIVY · OPA · SSM · IAM</div>
+        </div>
+        <div class="glass-card rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">2021</div>
+          <div class="text-xs text-slate-400 mt-1 font-mono">AGENCY FOUNDED</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="about">
- <div class="container about-grid">
-  <div>
-   <div class="section-tag">ABOUT OUR AGENCY</div>
-   <h2>Technology and digital solutions under one roof.</h2>
-   <p>Gondal Digital Agency is a digital services and technology-focused business founded by Muhammad Sheraz Gondal.</p>
-   <p>Our service portfolio covers web and software development, digital marketing, SEO, creative design, e-commerce and IT solutions, including cloud technologies.</p>
-   <p>We aim to understand each business challenge and recommend practical solutions aligned with project requirements and goals.</p>
-   <a class="btn" href="#contact">Work With GDA</a>
-  </div>
-  <div class="about-box">
-   <div class="eyebrow">OUR APPROACH</div>
-   <h3>Understand. Design. Build. Improve.</h3>
-   <p>We focus on clear communication, practical planning, technology choices and solutions designed around business needs.</p>
-   <div class="stats">
-    <div class="stat"><strong>2021</strong><span>Agency founded</span></div>
-    <div class="stat"><strong>10</strong><span>Engineering projects</span></div>
-    <div class="stat"><strong>Global</strong><span>Target market</span></div>
-   </div>
-  </div>
- </div>
-</section>
+  <!-- 5 Core Expert Pillars (Matching Your Roadmap) -->
+  <section id="expertise" class="py-18 py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-slate-800/60">
+    <div class="text-center mb-12">
+      <span class="text-xs font-mono text-sky-400 uppercase tracking-widest">Technical Mastery</span>
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">5 Pillars of Cloud &amp; DevSecOps Expertise</h2>
+      <p class="text-sm text-slate-400 mt-2 max-w-2xl mx-auto">End-to-end engineering capabilities from containerization and orchestration to Infrastructure as Code and automated security gates.</p>
+    </div>
 
-<section class="services" id="services">
- <div class="container">
-  <div class="section-head">
-   <div class="section-tag">WHAT WE OFFER</div>
-   <h2>Our Digital & Business Services</h2>
-   <p>Integrated services to support your business from digital presence to technology infrastructure.</p>
-  </div>
-  <div class="grid">
-   <article class="card">
-    <div class="card-icon">💻</div>
-    <h3>Software & Web Development</h3>
-    <p>Modern digital experiences and custom software solutions.</p>
-    <ul><li>Custom Web Development</li><li>Shopify & WooCommerce Stores</li><li>Android & iOS Mobile Apps</li></ul>
-    <a class="learn" href="#contact">Learn More →</a>
-   </article>
-   <article class="card">
-    <div class="card-icon">📈</div>
-    <h3>Digital Marketing</h3>
-    <p>Digital strategies to strengthen your online presence.</p>
-    <ul><li>Social Media Management</li><li>Facebook, Google, TikTok & YouTube Ads</li><li>Content Creation</li></ul>
-    <a class="learn" href="#contact">Learn More →</a>
-   </article>
-   <article class="card">
-    <div class="card-icon">🔎</div>
-    <h3>SEO Services</h3>
-    <p>Search optimization focused on visibility and discoverability.</p>
-    <ul><li>On-Page & Off-Page SEO</li><li>Local SEO & GMB Optimization</li><li>Technical SEO Audits</li></ul>
-    <a class="learn" href="#contact">Learn More →</a>
-   </article>
-   <article class="card">
-    <div class="card-icon">🎨</div>
-    <h3>Graphic & Video Design</h3>
-    <p>Visual identity and creative content for your brand.</p>
-    <ul><li>Logo & Brand Identity</li><li>UI/UX Design</li><li>Video Editing & Motion Graphics</li></ul>
-    <a class="learn" href="#contact">Learn More →</a>
-   </article>
-   <article class="card">
-    <div class="card-icon">🛒</div>
-    <h3>E-Commerce Services</h3>
-    <p>Marketplace and online store setup and management.</p>
-    <ul><li>Amazon FBA Account Management</li><li>Etsy & eBay Shop Setup</li><li>Product Listing & SEO</li></ul>
-    <a class="learn" href="#contact">Learn More →</a>
-   </article>
-   <article class="card">
-    <div class="card-icon">🖥️</div>
-    <h3>IT Solutions</h3>
-    <p>Technology services and infrastructure support.</p>
-    <ul><li>IT Consultation</li><li>Domain & Hosting</li><li>AWS & Azure Cloud / Servers</li><li>CRM & ERP Setup</li></ul>
-    <a class="learn" href="#contact">Learn More →</a>
-   </article>
-  </div>
- </div>
-</section>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Pillar 1 -->
+      <div class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-sky-400 font-mono text-xs font-bold">01 // CONTAINERIZATION</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-sky-500/10 text-sky-300">Docker &amp; ECR</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Docker &amp; Multi-Stage Builds</h3>
+        <ul class="text-sm text-slate-400 space-y-1.5 mb-4">
+          <li>• Optimized Dockerfiles, Images &amp; Containers</li>
+          <li>• Persistent Volumes, Networks &amp; Docker Compose</li>
+          <li>• Amazon ECR Private Registry &amp; EC2 Deployments</li>
+          <li>• Container Healthchecks &amp; Image Hardening</li>
+        </ul>
+      </div>
 
-<section class="cloud-section" id="cloud">
- <div class="container">
-  <div class="section-head">
-   <div class="section-tag">SPECIALIST TECHNOLOGY PORTFOLIO</div>
-   <h2>Cloud & DevOps Engineering</h2>
-   <p>Practical engineering projects and cloud-focused services built around security, automation, reliability and scalable infrastructure.</p>
-  </div>
-  <div class="grid">
-   <article class="card cloud-card"><div class="card-icon">☁️</div><h3>AWS Cloud Architecture</h3><p>Cloud infrastructure planning, AWS services and architecture solutions.</p></article>
-   <article class="card cloud-card"><div class="card-icon">⚙️</div><h3>DevOps & CI/CD</h3><p>Deployment workflows, automation and software delivery practices.</p></article>
-   <article class="card cloud-card"><div class="card-icon">🐳</div><h3>Docker & Containers</h3><p>Containerized applications and multi-container environments.</p></article>
-   <article class="card cloud-card"><div class="card-icon">🏗️</div><h3>Terraform & IaC</h3><p>Infrastructure as Code and reusable cloud infrastructure modules.</p></article>
-   <article class="card cloud-card"><div class="card-icon">🔐</div><h3>Cloud Security</h3><p>IAM, access control, security groups and secure architecture practices.</p></article>
-   <article class="card cloud-card"><div class="card-icon">📊</div><h3>Reliability & Recovery</h3><p>Monitoring, backups, recovery planning and infrastructure reliability.</p></article>
-  </div>
-  <div class="tech-tags">
-   <span>AWS</span><span>Docker</span><span>Terraform</span><span>Kubernetes</span>
-   <span>Git</span><span>CI/CD</span><span>Linux</span><span>Networking</span>
-   <span>IAM</span><span>CloudFront</span><span>EC2</span><span>RDS</span>
-  </div>
- </div>
-</section>
+      <!-- Pillar 2 -->
+      <div class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-blue-400 font-mono text-xs font-bold">02 // ORCHESTRATION</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/10 text-blue-300">Kubernetes &amp; EKS</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Kubernetes &amp; Amazon EKS</h3>
+        <ul class="text-sm text-slate-400 space-y-1.5 mb-4">
+          <li>• Pods, Deployments, Services &amp; Ingress Controllers</li>
+          <li>• ConfigMaps, Secrets &amp; Namespace Isolation</li>
+          <li>• Helm Charts, kubectl &amp; 3-Tier EKS Clusters</li>
+          <li>• HPA Autoscaling, RBAC &amp; Cluster Troubleshooting</li>
+        </ul>
+      </div>
 
-<section class="projects" id="projects">
- <div class="container">
-  <div class="section-head">
-   <div class="section-tag">ENGINEERING PORTFOLIO</div>
-   <h2>Cloud & DevOps Projects</h2>
-   <p>Ten hands-on engineering projects demonstrating work with containers, AWS cloud infrastructure and Terraform.</p>
-  </div>
-  <div class="grid">
-   <article class="project-card"><div class="project-number">PROJECT 01</div><h3>Containerized Flask App</h3><p>Flask application packaged and run as a Docker container.</p><div class="project-category">DOCKER · FLASK</div><a class="project-link" href="https://github.com/sherazgondal5212" target="_blank">GitHub Profile →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 02</div><h3>Healthchecked Flask Image</h3><p>Container health monitoring with Docker health checks.</p><div class="project-category">DOCKER · HEALTHCHECK</div><a class="project-link" href="https://github.com/sherazgondal5212/docker-healthcheck-flask" target="_blank">View Repository →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 03</div><h3>Multi-container App with Docker Compose</h3><p>Flask and PostgreSQL multi-container application.</p><div class="project-category">DOCKER COMPOSE · POSTGRESQL</div><a class="project-link" href="https://github.com/sherazgondal5212/docker-compose-flask-postgres" target="_blank">View Repository →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 04</div><h3>Push Image to Amazon ECR and Run it on EC2</h3><p>Container image registry and EC2 deployment workflow.</p><div class="project-category">AWS · ECR · EC2</div><a class="project-link" href="https://github.com/sherazgondal5212" target="_blank">GitHub Profile →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 05</div><h3>Custom VPC with Public and Private Subnets</h3><p>AWS network architecture with separated subnet tiers.</p><div class="project-category">AWS · VPC · NETWORKING</div><a class="project-link" href="https://github.com/sherazgondal5212" target="_blank">GitHub Profile →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 06</div><h3>EC2 behind Application Load Balancer with Auto Scaling</h3><p>Load balancing and scalable EC2 infrastructure.</p><div class="project-category">AWS · ALB · AUTO SCALING</div><a class="project-link" href="https://github.com/sherazgondal5212/aws-alb-autoscaling-ec2" target="_blank">View Repository →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 07</div><h3>IAM Least-Privilege Roles plus S3 Static Site with CloudFront</h3><p>Private S3 content delivery using CloudFront and controlled IAM permissions.</p><div class="project-category">AWS · IAM · S3 · CLOUDFRONT</div><a class="project-link" href="https://github.com/sherazgondal5212/gda-aws-p23-s3-cloudfront-iam" target="_blank">View Repository →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 08</div><h3>RDS in Private Subnet with Backups and Security Groups</h3><p>Database infrastructure with private networking and backup planning.</p><div class="project-category">AWS · RDS · BACKUPS</div><a class="project-link" href="https://github.com/sherazgondal5212/aws-rds-private-subnet-backups" target="_blank">View Repository →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 09</div><h3>First Terraform Project: EC2 and Security Group</h3><p>Provisioning EC2 infrastructure and security group using Terraform.</p><div class="project-category">TERRAFORM · AWS</div><a class="project-link" href="https://github.com/sherazgondal5212" target="_blank">GitHub Profile →</a></article>
-   <article class="project-card"><div class="project-number">PROJECT 10</div><h3>Reusable VPC Module</h3><p>Reusable Terraform module for structured VPC infrastructure.</p><div class="project-category">TERRAFORM · MODULES</div><a class="project-link" href="https://github.com/sherazgondal5212/terraform-aws-vpc-module" target="_blank">View Repository →</a></article>
-  </div>
-  <p style="text-align:center;margin-top:30px"><a class="btn" href="https://github.com/sherazgondal5212" target="_blank">Explore All GitHub Projects</a></p>
- </div>
-</section>
+      <!-- Pillar 3 -->
+      <div class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-purple-400 font-mono text-xs font-bold">03 // INFRASTRUCTURE AS CODE</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-purple-500/10 text-purple-300">Terraform &amp; Ansible</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Terraform Modules &amp; State</h3>
+        <ul class="text-sm text-slate-400 space-y-1.5 mb-4">
+          <li>• Providers, Resources, Variables &amp; Workspaces</li>
+          <li>• Remote S3 State Backend &amp; Native State Locking</li>
+          <li>• Reusable Production AWS VPC &amp; Compute Modules</li>
+          <li>• Plan, Apply, Drift Detection &amp; Ansible Playbooks</li>
+        </ul>
+      </div>
 
-<section class="international" id="international">
- <div class="container">
-  <div class="eyebrow">INTERNATIONAL CLIENTS</div>
-  <h2>Local expertise.<br>Global business mindset.</h2>
-  <p>Gondal Digital Agency welcomes inquiries from startups, entrepreneurs and small-to-medium businesses around the world. We collaborate remotely and discuss project scope, timelines and deliverables before work begins.</p>
-  <div class="countries">
-   <span>United Kingdom</span><span>Europe</span><span>Canada</span>
-   <span>United States</span><span>Australia</span><span>Worldwide</span>
-  </div>
-  <a class="btn" href="#contact">Discuss Your Project</a>
- </div>
-</section>
+      <!-- Pillar 4 -->
+      <div class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-amber-400 font-mono text-xs font-bold">04 // CLOUD ARCHITECTURE</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-amber-500/10 text-amber-300">AWS Production</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">AWS Multi-AZ Architecture</h3>
+        <ul class="text-sm text-slate-400 space-y-1.5 mb-4">
+          <li>• Custom VPC, Public/Private Subnets, IGW &amp; NAT</li>
+          <li>• IAM Least-Privilege, EC2, S3, CloudFront OAC &amp; RDS</li>
+          <li>• Application Load Balancer (ALB), ASG &amp; Route 53</li>
+          <li>• CloudWatch Monitoring, Backups &amp; FinOps Cost Control</li>
+        </ul>
+      </div>
 
-<section id="founder">
- <div class="container founder-grid">
-  <div class="founder-mark">GDA</div>
-  <div>
-   <div class="section-tag">FOUNDER & CEO</div>
-   <h2>Muhammad Sheraz Gondal</h2>
-   <div class="founder-role">Founder & CEO · Gondal Digital Agency</div>
-   <p>Leading Gondal Digital Agency since 2021, with a professional background in digital services and a growing technical portfolio in Cloud and DevOps engineering.</p>
-   <p>Focused on business growth, digital solutions, AWS cloud architecture, containerization and infrastructure automation.</p>
-   <a class="btn" href="https://www.linkedin.com/in/sherazgondal" target="_blank">Connect on LinkedIn</a>
-   <a class="btn btn-outline" style="margin-left:8px" href="https://github.com/sherazgondal5212" target="_blank">GitHub</a>
-  </div>
- </div>
-</section>
-
-<section class="contact" id="contact">
- <div class="container">
-  <div class="section-head">
-   <div class="section-tag">LET'S WORK TOGETHER</div>
-   <h2>Start Your Next Project</h2>
-   <p>Tell us about your business, technology challenge or project requirements.</p>
-  </div>
-  <div class="contact-grid">
-   <div class="contact-info">
-    <h3>Contact Gondal Digital Agency</h3>
-    <p>Have a project in mind? Get in touch to discuss your requirements.</p>
-    <p><strong>Website:</strong><br><a href="https://www.gondaldigitalagency.com" target="_blank">www.gondaldigitalagency.com</a></p>
-    <p><strong>Email:</strong><br><a href="mailto:info@gondaldigitalagency.com">info@gondaldigitalagency.com</a></p>
-    <p><strong>Founder:</strong><br>Muhammad Sheraz Gondal</p>
-    <p><strong>Availability:</strong><br>International remote project inquiries</p>
-   </div>
-   <form class="contact-form" onsubmit="sendInquiry(event)">
-    <label>Your Name</label>
-    <input id="name" required placeholder="Enter your name">
-    <label>Business Email</label>
-    <input id="email" type="email" required placeholder="you@company.com">
-    <label>Service Required</label>
-    <select id="service" required>
-     <option value="">Select a service</option>
-     <option>Software & Web Development</option>
-     <option>Digital Marketing</option>
-     <option>SEO Services</option>
-     <option>Graphic & Video Design</option>
-     <option>E-Commerce Services</option>
-     <option>IT Solutions</option>
-     <option>AWS Cloud & DevOps Engineering</option>
-     <option>Other / Consultation</option>
-    </select>
-    <label>Project Details</label>
-    <textarea id="message" required placeholder="Tell us about your project..."></textarea>
-    <button class="btn" type="submit">Send Project Inquiry →</button>
-    <p style="font-size:11px;color:#64748b;margin-top:12px">This form opens your email application to send the inquiry.</p>
-   </form>
-  </div>
- </div>
-</section>
-</main>
-
-<footer>
- <div class="container">
-  <div class="logo">GONDAL DIGITAL AGENCY</div>
-  <p>Digital Innovation. Cloud Engineering. Business Growth.</p>
-  <p><a href="https://www.gondaldigitalagency.com">www.gondaldigitalagency.com</a></p>
-  <p>© <span id="year"></span> Gondal Digital Agency. All Rights Reserved.</p>
- </div>
-</footer>
-
-<script>
-function toggleMenu(){
- document.getElementById('navLinks').classList.toggle('active');
-}
-document.querySelectorAll('.nav-links a').forEach(link=>{
- link.addEventListener('click',()=>{
-  document.getElementById('navLinks').classList.remove('active');
- });
-});
-function sendInquiry(e){
- e.preventDefault();
- const name=document.getElementById('name').value.trim();
- const email=document.getElementById('email').value.trim();
- const service=document.getElementById('service').value;
- const message=document.getElementById('message').value.trim();
- const subject=encodeURIComponent('GDA Project Inquiry - '+service);
- const body=encodeURIComponent(
-  'Name: '+name+'\nEmail: '+email+
-  '\nService: '+service+'\n\nProject Details:\n'+message
- );
- window.location.href='mailto:info@gondaldigitalagency.com?subject='+subject+'&body='+body;
-}
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body>
-</html>
+      <!-- Pillar 5 -->
+      <div class="glass-card rounded-2xl p-6 md:col-span-2 lg:col-span-2">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-emerald-400 font-mono text-xs font-bold">05 // DEVSECOPS &amp; SECURITY AUTOMATION</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300">Shift-Left Security</span>
+        </div>
